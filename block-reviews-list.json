@@ -1,0 +1,884 @@
+{
+    "version": "0.4",
+    "title": "Block \u2013 Reviews List",
+    "type": "section",
+    "metadata": {
+        "template_type": "section-testimonial",
+        "include_in_zip": "1",
+        "elementor_pro_required": null,
+        "wp_page_template": "default"
+    },
+    "content": [
+        {
+            "id": "4cbf532f",
+            "settings": {
+                "background_background": "classic",
+                "margin": {
+                    "unit": "px",
+                    "top": "0",
+                    "right": 0,
+                    "bottom": "0",
+                    "left": 0,
+                    "isLinked": false
+                },
+                "padding": {
+                    "unit": "px",
+                    "top": "0",
+                    "right": "0",
+                    "bottom": "0",
+                    "left": "0",
+                    "isLinked": false
+                },
+                "__globals__": {
+                    "background_color": "globals\/colors?id=accent"
+                },
+                "_title": "Reviews",
+                "pa_condition_repeater": [
+                    {
+                        "_id": "fd92d1f"
+                    }
+                ]
+            },
+            "elements": [
+                {
+                    "id": "70759e35",
+                    "settings": {
+                        "_column_size": 100,
+                        "_inline_size": null,
+                        "margin": {
+                            "unit": "px",
+                            "top": "0",
+                            "right": "0",
+                            "bottom": "0",
+                            "left": "0",
+                            "isLinked": false
+                        },
+                        "padding": {
+                            "unit": "px",
+                            "top": "100",
+                            "right": "0",
+                            "bottom": "100",
+                            "left": "0",
+                            "isLinked": false
+                        },
+                        "__globals__": {
+                            "background_color": "globals\/colors?id=e08a25d"
+                        },
+                        "padding_tablet": {
+                            "unit": "px",
+                            "top": "80",
+                            "right": "30",
+                            "bottom": "80",
+                            "left": "30",
+                            "isLinked": false
+                        },
+                        "padding_mobile": {
+                            "unit": "px",
+                            "top": "60",
+                            "right": "20",
+                            "bottom": "60",
+                            "left": "20",
+                            "isLinked": false
+                        },
+                        "pa_condition_repeater": [
+                            {
+                                "_id": "1cecae3"
+                            }
+                        ]
+                    },
+                    "elements": [
+                        {
+                            "id": "684706ca",
+                            "settings": {
+                                "sg_setting_slide_show_responsive": {
+                                    "unit": "px",
+                                    "size": 2,
+                                    "sizes": []
+                                },
+                                "sg_setting_autoplay": "",
+                                "sg_setting_autoplay_pause": "yes",
+                                "sg_setting_arrow": "",
+                                "sg_setting_arrow_position": "top-left",
+                                "sg_setting_dots": "yes",
+                                "sg_setting_quote": "yes",
+                                "sg_setting_rating": "yes",
+                                "sg_testimonials_list": [
+                                    {
+                                        "sg_testimonials_list_client_avatar": {
+                                            "url": "https:\/\/a.catand.us\/concretor\/wp-content\/uploads\/sites\/16\/2021\/09\/portrait-of-smiling-businessman-standing-in-lobby-3QPCMXE.jpg",
+                                            "id": 2400,
+                                            "alt": "",
+                                            "source": "library"
+                                        },
+                                        "_id": "a0191e3",
+                                        "sg_testimonials_list_client_name": "Gerald Snow",
+                                        "sg_testimonials_list_designation": "Chicago",
+                                        "sg_testimonials_list_review": "Proin gravida nibh vel velit auctor aliquet. Aenean sollicitudin, lorem quis bibendum auctor, nisi elit consequat ipsum, nec sagittis sem nibh id elit. Duis sed odio sit amet nibh vulputate cursus. Gravida nibh vel velit auctor aliquet. ",
+                                        "sg_testimonials_list_background_background_gradient_angle": {
+                                            "unit": "deg",
+                                            "size": 320,
+                                            "sizes": []
+                                        },
+                                        "__globals__": {
+                                            "sg_testimonials_list_background_background_color": "",
+                                            "sg_testimonials_list_background_background_color_b": ""
+                                        }
+                                    },
+                                    {
+                                        "sg_testimonials_list_client_avatar": {
+                                            "url": "https:\/\/a.catand.us\/concretor\/wp-content\/uploads\/sites\/16\/2021\/09\/successful-female-broker-headshot-YPEHMWD.jpg",
+                                            "id": 2399,
+                                            "alt": "",
+                                            "source": "library"
+                                        },
+                                        "_id": "a5499be",
+                                        "sg_testimonials_list_client_name": "Lesley Holden",
+                                        "sg_testimonials_list_designation": "Seattle",
+                                        "sg_testimonials_list_review": "Gravida nibh vel velit auctor aliquet. Aenean sollicitudin, lorem quis bibendum auctor, nisi elit consequat ipsum, nec sagittis sem nibh id elit. Duis sed odio sit amet nibh vulputate. Proin gravida nibh vel velit auctor aliquet. "
+                                    }
+                                ],
+                                "st_dots_width_responsive": {
+                                    "unit": "px",
+                                    "size": 8,
+                                    "sizes": []
+                                },
+                                "st_dots_height_responsive": {
+                                    "unit": "px",
+                                    "size": 8,
+                                    "sizes": []
+                                },
+                                "st_dots_active_width_responsive": {
+                                    "unit": "px",
+                                    "size": 8,
+                                    "sizes": []
+                                },
+                                "st_dots_active_height_responsive": {
+                                    "unit": "px",
+                                    "size": 8,
+                                    "sizes": []
+                                },
+                                "st_dots_active_color_responsive": "#F4AF00",
+                                "__globals__": {
+                                    "st_dots_color_responsive": "globals\/colors?id=secondary",
+                                    "st_dots_active_color_responsive": "globals\/colors?id=text",
+                                    "st_description_typography_content_typography_typography": "globals\/typography?id=secondary",
+                                    "st_description_color_responsive": "globals\/colors?id=text",
+                                    "st_quote_normal_color_responsive": "globals\/colors?id=text",
+                                    "st_client_name_normal_color_responsive": "globals\/colors?id=text",
+                                    "st_client_name_normal_typography_content_typography_typography": "globals\/typography?id=secondary",
+                                    "st_client_designation_normal_color_responsive": "globals\/colors?id=text",
+                                    "st_client_designation_normal_typography_content_typography_typography": "globals\/typography?id=accent",
+                                    "st_rating_color_responsive": "globals\/colors?id=secondary",
+                                    "st_rating_hover_color_responsive": ""
+                                },
+                                "sg_setting_margin_responsive": {
+                                    "unit": "px",
+                                    "size": 50,
+                                    "sizes": []
+                                },
+                                "sg_setting_padding_responsive": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": false
+                                },
+                                "sg_setting_autoplay_speed": {
+                                    "unit": "px",
+                                    "size": 5000,
+                                    "sizes": []
+                                },
+                                "sg_setting_quote_icon": {
+                                    "value": "jki jki-quote2-light",
+                                    "library": "jkiticon"
+                                },
+                                "st_layout_boxshadow_box_shadow_box_shadow_type": "yes",
+                                "st_layout_boxshadow_box_shadow_box_shadow": {
+                                    "horizontal": 0,
+                                    "vertical": 0,
+                                    "blur": 0,
+                                    "spread": 0,
+                                    "color": "rgba(0,0,0,0.5)"
+                                },
+                                "st_wrapper_fix_height": "",
+                                "st_description_color_responsive": "#000000",
+                                "st_quote_normal_color_responsive": "#000000",
+                                "st_client_name_normal_color_responsive": "#000000",
+                                "st_client_image_padding_responsive": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "5",
+                                    "left": "0",
+                                    "isLinked": false
+                                },
+                                "st_client_image_width_responsive": {
+                                    "unit": "px",
+                                    "size": "",
+                                    "sizes": []
+                                },
+                                "st_client_layout_bottom_position_responsive": {
+                                    "unit": "px",
+                                    "size": -100,
+                                    "sizes": []
+                                },
+                                "_padding": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": false
+                                },
+                                "_margin": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": false
+                                },
+                                "st_wrapper_alignment_responsive_mobile": "center",
+                                "st_client_layout_bottom_position_responsive_mobile": {
+                                    "unit": "px",
+                                    "size": -100,
+                                    "sizes": []
+                                },
+                                "st_wrapper_alignment_responsive": "center",
+                                "st_description_margin_responsive": {
+                                    "unit": "px",
+                                    "top": "10",
+                                    "right": "20",
+                                    "bottom": "40",
+                                    "left": "20",
+                                    "isLinked": false
+                                },
+                                "pa_condition_repeater": [
+                                    {
+                                        "_id": "e8f02ce"
+                                    }
+                                ],
+                                "st_wrapper_margin_responsive": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "100",
+                                    "left": "0",
+                                    "isLinked": false
+                                },
+                                "st_layout_padding_responsive": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": false
+                                },
+                                "st_layout_border_radius_responsive": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": false
+                                },
+                                "st_quote_normal_font_size_responsive": {
+                                    "unit": "px",
+                                    "size": 50,
+                                    "sizes": []
+                                },
+                                "st_quote_normal_margin_bottom_responsive": {
+                                    "unit": "px",
+                                    "size": 0,
+                                    "sizes": []
+                                },
+                                "st_quote_normal_padding_responsive": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": true
+                                },
+                                "st_quote_normal_border_radius_responsive": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": true
+                                },
+                                "st_rating_color_responsive": "#C91B21",
+                                "st_rating_font_size_responsive": {
+                                    "unit": "px",
+                                    "size": 12,
+                                    "sizes": []
+                                },
+                                "sg_testimonials_list_rating": {
+                                    "unit": "px",
+                                    "size": 5,
+                                    "sizes": []
+                                },
+                                "_animation": "fadeInUp",
+                                "_animation_delay": 0
+                            },
+                            "elements": [],
+                            "isInner": false,
+                            "widgetType": "jkit_testimonials",
+                            "elType": "widget"
+                        },
+                        {
+                            "id": "46050152",
+                            "settings": {
+                                "space_mobile": {
+                                    "unit": "px",
+                                    "size": 30,
+                                    "sizes": []
+                                },
+                                "pa_condition_repeater": [
+                                    {
+                                        "_id": "22d5579"
+                                    }
+                                ],
+                                "space_tablet": {
+                                    "unit": "px",
+                                    "size": 40,
+                                    "sizes": []
+                                }
+                            },
+                            "elements": [],
+                            "isInner": false,
+                            "widgetType": "spacer",
+                            "elType": "widget"
+                        },
+                        {
+                            "id": "24bbfe0",
+                            "settings": {
+                                "sg_setting_slide_show_responsive": {
+                                    "unit": "px",
+                                    "size": 2,
+                                    "sizes": []
+                                },
+                                "sg_setting_autoplay": "",
+                                "sg_setting_autoplay_pause": "yes",
+                                "sg_setting_arrow": "",
+                                "sg_setting_arrow_position": "top-left",
+                                "sg_setting_dots": "yes",
+                                "sg_setting_quote": "yes",
+                                "sg_setting_rating": "yes",
+                                "sg_testimonials_list": [
+                                    {
+                                        "sg_testimonials_list_client_avatar": {
+                                            "url": "https:\/\/a.catand.us\/concretor\/wp-content\/uploads\/sites\/16\/2021\/09\/portrait-of-woman-standing-in-busy-creative-office-P2F47DX.jpg",
+                                            "id": 2397,
+                                            "alt": "",
+                                            "source": "library"
+                                        },
+                                        "_id": "a0191e3",
+                                        "sg_testimonials_list_client_name": "Martha Fox",
+                                        "sg_testimonials_list_designation": "New York",
+                                        "sg_testimonials_list_review": "Nibh vel velit auctor aliquet. Aenean sollicitudin, lorem quis bibendum auctor, nisi elit consequat ipsum, nec sagittis sem nibh id elit. Duis sed odio sit amet nibh vulputate cursus a sit. Nibh vel velit auctor aliquet.",
+                                        "sg_testimonials_list_background_background_gradient_angle": {
+                                            "unit": "deg",
+                                            "size": 320,
+                                            "sizes": []
+                                        },
+                                        "__globals__": {
+                                            "sg_testimonials_list_background_background_color": "",
+                                            "sg_testimonials_list_background_background_color_b": ""
+                                        }
+                                    },
+                                    {
+                                        "sg_testimonials_list_client_avatar": {
+                                            "url": "https:\/\/a.catand.us\/concretor\/wp-content\/uploads\/sites\/16\/2021\/09\/businessman-portrait-on-stairs-9SEZLFH.jpg",
+                                            "id": 2398,
+                                            "alt": "",
+                                            "source": "library"
+                                        },
+                                        "_id": "5fac12b",
+                                        "sg_testimonials_list_client_name": "Quentin Odom",
+                                        "sg_testimonials_list_designation": "Arizona",
+                                        "sg_testimonials_list_review": "Vel velit auctor aliquet. Aenean sollicitudin, lorem quis bibendum auctor, nisi elit consequat ipsum, nec sagittis sem nibh id elit. Duis sed odio sit amet nibh vulputate cursus a sit amet. Vel velit auctor aliquet.",
+                                        "sg_testimonials_list_rating": {
+                                            "unit": "px",
+                                            "size": 4.5,
+                                            "sizes": []
+                                        }
+                                    }
+                                ],
+                                "st_dots_width_responsive": {
+                                    "unit": "px",
+                                    "size": 8,
+                                    "sizes": []
+                                },
+                                "st_dots_height_responsive": {
+                                    "unit": "px",
+                                    "size": 8,
+                                    "sizes": []
+                                },
+                                "st_dots_active_width_responsive": {
+                                    "unit": "px",
+                                    "size": 8,
+                                    "sizes": []
+                                },
+                                "st_dots_active_height_responsive": {
+                                    "unit": "px",
+                                    "size": 8,
+                                    "sizes": []
+                                },
+                                "st_dots_active_color_responsive": "#F4AF00",
+                                "__globals__": {
+                                    "st_dots_color_responsive": "globals\/colors?id=secondary",
+                                    "st_dots_active_color_responsive": "globals\/colors?id=text",
+                                    "st_description_typography_content_typography_typography": "globals\/typography?id=secondary",
+                                    "st_description_color_responsive": "globals\/colors?id=text",
+                                    "st_quote_normal_color_responsive": "globals\/colors?id=text",
+                                    "st_client_name_normal_color_responsive": "globals\/colors?id=text",
+                                    "st_client_name_normal_typography_content_typography_typography": "globals\/typography?id=secondary",
+                                    "st_client_designation_normal_color_responsive": "globals\/colors?id=text",
+                                    "st_client_designation_normal_typography_content_typography_typography": "globals\/typography?id=accent",
+                                    "st_rating_color_responsive": "globals\/colors?id=secondary",
+                                    "st_rating_hover_color_responsive": ""
+                                },
+                                "sg_setting_margin_responsive": {
+                                    "unit": "px",
+                                    "size": 50,
+                                    "sizes": []
+                                },
+                                "sg_setting_padding_responsive": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": false
+                                },
+                                "sg_setting_autoplay_speed": {
+                                    "unit": "px",
+                                    "size": 5000,
+                                    "sizes": []
+                                },
+                                "sg_setting_quote_icon": {
+                                    "value": "jki jki-quote2-light",
+                                    "library": "jkiticon"
+                                },
+                                "st_layout_boxshadow_box_shadow_box_shadow_type": "yes",
+                                "st_layout_boxshadow_box_shadow_box_shadow": {
+                                    "horizontal": 0,
+                                    "vertical": 0,
+                                    "blur": 0,
+                                    "spread": 0,
+                                    "color": "rgba(0,0,0,0.5)"
+                                },
+                                "st_wrapper_fix_height": "",
+                                "st_description_typography_content_typography_font_family": "Antonio",
+                                "st_description_typography_content_typography_font_weight": "600",
+                                "st_description_color_responsive": "#000000",
+                                "st_quote_normal_color_responsive": "#000000",
+                                "st_client_name_normal_color_responsive": "#000000",
+                                "st_client_image_padding_responsive": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "5",
+                                    "left": "0",
+                                    "isLinked": false
+                                },
+                                "st_client_image_width_responsive": {
+                                    "unit": "px",
+                                    "size": "",
+                                    "sizes": []
+                                },
+                                "st_client_layout_bottom_position_responsive": {
+                                    "unit": "px",
+                                    "size": -100,
+                                    "sizes": []
+                                },
+                                "_padding": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": false
+                                },
+                                "_margin": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": false
+                                },
+                                "st_wrapper_alignment_responsive_mobile": "center",
+                                "st_client_layout_bottom_position_responsive_mobile": {
+                                    "unit": "px",
+                                    "size": -100,
+                                    "sizes": []
+                                },
+                                "st_wrapper_alignment_responsive": "center",
+                                "st_description_margin_responsive": {
+                                    "unit": "px",
+                                    "top": "10",
+                                    "right": "20",
+                                    "bottom": "40",
+                                    "left": "20",
+                                    "isLinked": false
+                                },
+                                "pa_condition_repeater": [
+                                    {
+                                        "_id": "e8f02ce"
+                                    }
+                                ],
+                                "st_wrapper_margin_responsive": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "100",
+                                    "left": "0",
+                                    "isLinked": false
+                                },
+                                "st_layout_padding_responsive": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": false
+                                },
+                                "st_layout_border_radius_responsive": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": false
+                                },
+                                "st_description_typography_content_typography_typography": "custom",
+                                "st_quote_normal_font_size_responsive": {
+                                    "unit": "px",
+                                    "size": 50,
+                                    "sizes": []
+                                },
+                                "st_quote_normal_margin_bottom_responsive": {
+                                    "unit": "px",
+                                    "size": 0,
+                                    "sizes": []
+                                },
+                                "st_quote_normal_padding_responsive": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": true
+                                },
+                                "st_quote_normal_border_radius_responsive": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": true
+                                },
+                                "st_rating_color_responsive": "#C91B21",
+                                "st_rating_font_size_responsive": {
+                                    "unit": "px",
+                                    "size": 12,
+                                    "sizes": []
+                                },
+                                "sg_testimonials_list_rating": {
+                                    "unit": "px",
+                                    "size": 5,
+                                    "sizes": []
+                                },
+                                "_animation": "fadeInUp",
+                                "_animation_delay": 200
+                            },
+                            "elements": [],
+                            "isInner": false,
+                            "widgetType": "jkit_testimonials",
+                            "elType": "widget"
+                        },
+                        {
+                            "id": "19c1146a",
+                            "settings": {
+                                "space_mobile": {
+                                    "unit": "px",
+                                    "size": 30,
+                                    "sizes": []
+                                },
+                                "pa_condition_repeater": [
+                                    {
+                                        "_id": "22d5579"
+                                    }
+                                ],
+                                "space_tablet": {
+                                    "unit": "px",
+                                    "size": 40,
+                                    "sizes": []
+                                }
+                            },
+                            "elements": [],
+                            "isInner": false,
+                            "widgetType": "spacer",
+                            "elType": "widget"
+                        },
+                        {
+                            "id": "417d934",
+                            "settings": {
+                                "sg_setting_slide_show_responsive": {
+                                    "unit": "px",
+                                    "size": 2,
+                                    "sizes": []
+                                },
+                                "sg_setting_autoplay": "",
+                                "sg_setting_autoplay_pause": "yes",
+                                "sg_setting_arrow": "",
+                                "sg_setting_arrow_position": "top-left",
+                                "sg_setting_dots": "yes",
+                                "sg_setting_quote": "yes",
+                                "sg_setting_rating": "yes",
+                                "sg_testimonials_list": [
+                                    {
+                                        "sg_testimonials_list_client_avatar": {
+                                            "url": "https:\/\/a.catand.us\/concretor\/wp-content\/uploads\/sites\/16\/2021\/08\/portrait-of-business-team-posing-in-office-YEJDFGX.jpg",
+                                            "id": 2307,
+                                            "alt": "",
+                                            "source": "library"
+                                        },
+                                        "_id": "a0191e3",
+                                        "sg_testimonials_list_client_name": "Berry Beasley",
+                                        "sg_testimonials_list_designation": "Texas",
+                                        "sg_testimonials_list_review": "Nunc et velit tempor, placerat dui non, commodo purus. Phasellus tristique metus ac risus gravida malesuada nec nec est. Suspendisse commodo leo quis nisl ornare, sit amet bibendum odio posuere.",
+                                        "sg_testimonials_list_background_background_gradient_angle": {
+                                            "unit": "deg",
+                                            "size": 320,
+                                            "sizes": []
+                                        },
+                                        "__globals__": {
+                                            "sg_testimonials_list_background_background_color": "",
+                                            "sg_testimonials_list_background_background_color_b": ""
+                                        }
+                                    },
+                                    {
+                                        "sg_testimonials_list_client_avatar": {
+                                            "url": "https:\/\/a.catand.us\/concretor\/wp-content\/uploads\/sites\/16\/2021\/08\/portrait-of-young-beautiful-businesswoman-in-offic-BEKSTN5.jpg",
+                                            "id": 2306,
+                                            "alt": "",
+                                            "source": "library"
+                                        },
+                                        "_id": "5fac12b",
+                                        "sg_testimonials_list_client_name": "Gena Austin",
+                                        "sg_testimonials_list_designation": "Florida",
+                                        "sg_testimonials_list_review": "Integer nisi neque, finibus eu tempor id, placerat id enim. Vivamus sed venenatis odio, vel vestibulum nisi. Aenean sit amet purus et felis suscipit luctus vitae ac libero. Vivamus ac sem elit."
+                                    }
+                                ],
+                                "st_dots_width_responsive": {
+                                    "unit": "px",
+                                    "size": 8,
+                                    "sizes": []
+                                },
+                                "st_dots_height_responsive": {
+                                    "unit": "px",
+                                    "size": 8,
+                                    "sizes": []
+                                },
+                                "st_dots_active_width_responsive": {
+                                    "unit": "px",
+                                    "size": 8,
+                                    "sizes": []
+                                },
+                                "st_dots_active_height_responsive": {
+                                    "unit": "px",
+                                    "size": 8,
+                                    "sizes": []
+                                },
+                                "st_dots_active_color_responsive": "#F4AF00",
+                                "__globals__": {
+                                    "st_dots_color_responsive": "globals\/colors?id=secondary",
+                                    "st_dots_active_color_responsive": "globals\/colors?id=text",
+                                    "st_description_typography_content_typography_typography": "globals\/typography?id=secondary",
+                                    "st_description_color_responsive": "globals\/colors?id=text",
+                                    "st_quote_normal_color_responsive": "globals\/colors?id=text",
+                                    "st_client_name_normal_color_responsive": "globals\/colors?id=text",
+                                    "st_client_name_normal_typography_content_typography_typography": "globals\/typography?id=secondary",
+                                    "st_client_designation_normal_color_responsive": "globals\/colors?id=text",
+                                    "st_client_designation_normal_typography_content_typography_typography": "globals\/typography?id=accent",
+                                    "st_rating_color_responsive": "globals\/colors?id=secondary",
+                                    "st_rating_hover_color_responsive": ""
+                                },
+                                "sg_setting_margin_responsive": {
+                                    "unit": "px",
+                                    "size": 50,
+                                    "sizes": []
+                                },
+                                "sg_setting_padding_responsive": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": false
+                                },
+                                "sg_setting_autoplay_speed": {
+                                    "unit": "px",
+                                    "size": 5000,
+                                    "sizes": []
+                                },
+                                "sg_setting_quote_icon": {
+                                    "value": "jki jki-quote2-light",
+                                    "library": "jkiticon"
+                                },
+                                "st_layout_boxshadow_box_shadow_box_shadow_type": "yes",
+                                "st_layout_boxshadow_box_shadow_box_shadow": {
+                                    "horizontal": 0,
+                                    "vertical": 0,
+                                    "blur": 0,
+                                    "spread": 0,
+                                    "color": "rgba(0,0,0,0.5)"
+                                },
+                                "st_wrapper_fix_height": "",
+                                "st_description_typography_content_typography_font_family": "Antonio",
+                                "st_description_typography_content_typography_font_weight": "600",
+                                "st_description_color_responsive": "#000000",
+                                "st_quote_normal_color_responsive": "#000000",
+                                "st_client_name_normal_color_responsive": "#000000",
+                                "st_client_image_padding_responsive": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "5",
+                                    "left": "0",
+                                    "isLinked": false
+                                },
+                                "st_client_image_width_responsive": {
+                                    "unit": "px",
+                                    "size": "",
+                                    "sizes": []
+                                },
+                                "st_client_layout_bottom_position_responsive": {
+                                    "unit": "px",
+                                    "size": -100,
+                                    "sizes": []
+                                },
+                                "_padding": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": false
+                                },
+                                "_margin": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": false
+                                },
+                                "st_wrapper_alignment_responsive_mobile": "center",
+                                "st_client_layout_bottom_position_responsive_mobile": {
+                                    "unit": "px",
+                                    "size": -100,
+                                    "sizes": []
+                                },
+                                "st_wrapper_alignment_responsive": "center",
+                                "st_description_margin_responsive": {
+                                    "unit": "px",
+                                    "top": "10",
+                                    "right": "20",
+                                    "bottom": "40",
+                                    "left": "20",
+                                    "isLinked": false
+                                },
+                                "pa_condition_repeater": [
+                                    {
+                                        "_id": "e8f02ce"
+                                    }
+                                ],
+                                "st_wrapper_margin_responsive": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "100",
+                                    "left": "0",
+                                    "isLinked": false
+                                },
+                                "st_layout_padding_responsive": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": false
+                                },
+                                "st_layout_border_radius_responsive": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": false
+                                },
+                                "st_description_typography_content_typography_typography": "custom",
+                                "st_quote_normal_font_size_responsive": {
+                                    "unit": "px",
+                                    "size": 50,
+                                    "sizes": []
+                                },
+                                "st_quote_normal_margin_bottom_responsive": {
+                                    "unit": "px",
+                                    "size": 0,
+                                    "sizes": []
+                                },
+                                "st_quote_normal_padding_responsive": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": true
+                                },
+                                "st_quote_normal_border_radius_responsive": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": true
+                                },
+                                "st_rating_color_responsive": "#C91B21",
+                                "st_rating_font_size_responsive": {
+                                    "unit": "px",
+                                    "size": 12,
+                                    "sizes": []
+                                },
+                                "sg_testimonials_list_rating": {
+                                    "unit": "px",
+                                    "size": 5,
+                                    "sizes": []
+                                },
+                                "_animation": "fadeInUp",
+                                "_animation_delay": 400
+                            },
+                            "elements": [],
+                            "isInner": false,
+                            "widgetType": "jkit_testimonials",
+                            "elType": "widget"
+                        }
+                    ],
+                    "isInner": false,
+                    "elType": "column"
+                }
+            ],
+            "isInner": false,
+            "elType": "section"
+        }
+    ],
+    "page_settings": {
+        "eael_ext_toc_title": "Table of Contents"
+    }
+}

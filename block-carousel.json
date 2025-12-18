@@ -1,0 +1,214 @@
+{
+    "version": "0.4",
+    "title": "Block \u2013 Carousel",
+    "type": "section",
+    "metadata": {
+        "template_type": "section-gallery",
+        "include_in_zip": "1",
+        "elementor_pro_required": null,
+        "wp_page_template": "default"
+    },
+    "content": [
+        {
+            "id": "25caa38c",
+            "settings": {
+                "layout": "full_width",
+                "background_background": "classic",
+                "margin": {
+                    "unit": "px",
+                    "top": "0",
+                    "right": 0,
+                    "bottom": "0",
+                    "left": 0,
+                    "isLinked": false
+                },
+                "padding": {
+                    "unit": "px",
+                    "top": "0",
+                    "right": "0",
+                    "bottom": "0",
+                    "left": "0",
+                    "isLinked": false
+                },
+                "_title": "Img Carousel",
+                "__globals__": {
+                    "background_color": "globals\/colors?id=text",
+                    "background_overlay_color": "globals\/colors?id=text"
+                },
+                "background_overlay_image": {
+                    "url": "",
+                    "id": "",
+                    "alt": "",
+                    "source": "library"
+                },
+                "background_overlay_position": "center center",
+                "background_overlay_repeat": "no-repeat",
+                "background_overlay_size": "cover",
+                "background_overlay_opacity": {
+                    "unit": "px",
+                    "size": 0.8,
+                    "sizes": []
+                },
+                "pa_condition_repeater": [
+                    {
+                        "_id": "04d1efb"
+                    }
+                ]
+            },
+            "elements": [
+                {
+                    "id": "47456fb2",
+                    "settings": {
+                        "_column_size": 100,
+                        "_inline_size": null,
+                        "margin": {
+                            "unit": "px",
+                            "top": "0",
+                            "right": "0",
+                            "bottom": "-6",
+                            "left": "0",
+                            "isLinked": false
+                        },
+                        "padding": {
+                            "unit": "px",
+                            "top": "0",
+                            "right": "0",
+                            "bottom": "0",
+                            "left": "0",
+                            "isLinked": false
+                        },
+                        "margin_tablet": {
+                            "unit": "px",
+                            "top": "0",
+                            "right": "0",
+                            "bottom": "-5",
+                            "left": "0",
+                            "isLinked": false
+                        },
+                        "margin_mobile": {
+                            "unit": "px",
+                            "top": "0",
+                            "right": "0",
+                            "bottom": "-4",
+                            "left": "0",
+                            "isLinked": false
+                        },
+                        "pa_condition_repeater": [
+                            {
+                                "_id": "9c0cad0"
+                            }
+                        ]
+                    },
+                    "elements": [
+                        {
+                            "id": "3ac98133",
+                            "settings": {
+                                "carousel": [
+                                    {
+                                        "id": 2273,
+                                        "url": "https:\/\/a.catand.us\/concretor\/wp-content\/uploads\/sites\/16\/2021\/08\/modern-apartment-building-NPMF9PY.jpg"
+                                    },
+                                    {
+                                        "id": 2270,
+                                        "url": "https:\/\/a.catand.us\/concretor\/wp-content\/uploads\/sites\/16\/2021\/08\/escalator-in-modern-shopping-mall-shopping-centre-E8UJNDC.jpg"
+                                    },
+                                    {
+                                        "id": 2272,
+                                        "url": "https:\/\/a.catand.us\/concretor\/wp-content\/uploads\/sites\/16\/2021\/08\/facade-of-a-factory-building-PCAQ49Z.jpg"
+                                    },
+                                    {
+                                        "id": 2275,
+                                        "url": "https:\/\/a.catand.us\/concretor\/wp-content\/uploads\/sites\/16\/2021\/08\/modern-building-with-windows-97BFCSS.jpg"
+                                    },
+                                    {
+                                        "id": 2276,
+                                        "url": "https:\/\/a.catand.us\/concretor\/wp-content\/uploads\/sites\/16\/2021\/08\/rows-of-yellow-and-blue-stadium-seats-on-soccer-fi-T7AKFMB.jpg"
+                                    },
+                                    {
+                                        "id": 2271,
+                                        "url": "https:\/\/a.catand.us\/concretor\/wp-content\/uploads\/sites\/16\/2021\/08\/exterior-of-a-greek-resort-Q37GVGR.jpg"
+                                    },
+                                    {
+                                        "id": 2274,
+                                        "url": "https:\/\/a.catand.us\/concretor\/wp-content\/uploads\/sites\/16\/2021\/08\/modern-building-texture-2SC27QP.jpg"
+                                    },
+                                    {
+                                        "id": 2277,
+                                        "url": "https:\/\/a.catand.us\/concretor\/wp-content\/uploads\/sites\/16\/2021\/08\/warehouse-for-parcels-and-loads-KAFET8F.jpg"
+                                    }
+                                ],
+                                "thumbnail_size": "custom",
+                                "slides_to_show": "5",
+                                "slides_to_scroll": "1",
+                                "arrows_size": {
+                                    "unit": "px",
+                                    "size": 24,
+                                    "sizes": []
+                                },
+                                "dots_size": {
+                                    "unit": "px",
+                                    "size": 8,
+                                    "sizes": []
+                                },
+                                "__globals__": {
+                                    "arrows_color": "globals\/colors?id=88eb938",
+                                    "dots_color": "globals\/colors?id=88eb938"
+                                },
+                                "thumbnail_custom_dimension": {
+                                    "width": "800",
+                                    "height": "800"
+                                },
+                                "slides_to_show_tablet": "4",
+                                "slides_to_scroll_tablet": "1",
+                                "link_to": "file",
+                                "open_lightbox": "yes",
+                                "dots_position": "inside",
+                                "image_border_radius": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": false
+                                },
+                                "_margin": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": false
+                                },
+                                "_padding": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": false
+                                },
+                                "pa_condition_repeater": [
+                                    {
+                                        "_id": "42c736c"
+                                    }
+                                ],
+                                "_animation": "fadeInUp"
+                            },
+                            "elements": [],
+                            "isInner": false,
+                            "widgetType": "image-carousel",
+                            "elType": "widget"
+                        }
+                    ],
+                    "isInner": false,
+                    "elType": "column"
+                }
+            ],
+            "isInner": false,
+            "elType": "section"
+        }
+    ],
+    "page_settings": {
+        "eael_ext_toc_title": "Table of Contents"
+    }
+}

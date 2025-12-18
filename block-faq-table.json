@@ -1,0 +1,354 @@
+{
+    "version": "0.4",
+    "title": "Block &#8211; FAQ Table",
+    "type": "section",
+    "metadata": {
+        "template_type": "section-faq",
+        "include_in_zip": "1",
+        "elementor_pro_required": null,
+        "wp_page_template": "default"
+    },
+    "content": [
+        {
+            "id": "66f1a573",
+            "settings": {
+                "background_background": "classic",
+                "margin": {
+                    "unit": "px",
+                    "top": "0",
+                    "right": 0,
+                    "bottom": "0",
+                    "left": 0,
+                    "isLinked": false
+                },
+                "padding": {
+                    "unit": "px",
+                    "top": "0",
+                    "right": "0",
+                    "bottom": "0",
+                    "left": "0",
+                    "isLinked": false
+                },
+                "__globals__": {
+                    "background_color": "globals\/colors?id=accent"
+                },
+                "_title": "FAQ",
+                "pa_condition_repeater": [
+                    {
+                        "_id": "6ad25c2"
+                    }
+                ]
+            },
+            "elements": [
+                {
+                    "id": "786f4a22",
+                    "settings": {
+                        "_column_size": 100,
+                        "_inline_size": null,
+                        "margin": {
+                            "unit": "px",
+                            "top": "0",
+                            "right": "0",
+                            "bottom": "0",
+                            "left": "0",
+                            "isLinked": false
+                        },
+                        "padding": {
+                            "unit": "px",
+                            "top": "100",
+                            "right": "0",
+                            "bottom": "100",
+                            "left": "0",
+                            "isLinked": false
+                        },
+                        "__globals__": {
+                            "background_color": "globals\/colors?id=e08a25d"
+                        },
+                        "padding_tablet": {
+                            "unit": "px",
+                            "top": "80",
+                            "right": "30",
+                            "bottom": "80",
+                            "left": "30",
+                            "isLinked": false
+                        },
+                        "padding_mobile": {
+                            "unit": "px",
+                            "top": "60",
+                            "right": "20",
+                            "bottom": "60",
+                            "left": "20",
+                            "isLinked": false
+                        },
+                        "pa_condition_repeater": [
+                            {
+                                "_id": "956047b"
+                            }
+                        ]
+                    },
+                    "elements": [
+                        {
+                            "id": "3381a571",
+                            "settings": {
+                                "structure": "20",
+                                "margin": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": 0,
+                                    "bottom": "0",
+                                    "left": 0,
+                                    "isLinked": false
+                                },
+                                "padding": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": false
+                                },
+                                "pa_condition_repeater": [
+                                    {
+                                        "_id": "ec7e5a0"
+                                    }
+                                ]
+                            },
+                            "elements": [
+                                {
+                                    "id": "546d1bcd",
+                                    "settings": {
+                                        "_column_size": 50,
+                                        "_inline_size": null,
+                                        "margin": {
+                                            "unit": "px",
+                                            "top": "0",
+                                            "right": "0",
+                                            "bottom": "0",
+                                            "left": "0",
+                                            "isLinked": false
+                                        },
+                                        "padding": {
+                                            "unit": "px",
+                                            "top": "0",
+                                            "right": "30",
+                                            "bottom": "0",
+                                            "left": "0",
+                                            "isLinked": false
+                                        },
+                                        "padding_mobile": {
+                                            "unit": "px",
+                                            "top": "0",
+                                            "right": "0",
+                                            "bottom": "30",
+                                            "left": "0",
+                                            "isLinked": false
+                                        },
+                                        "pa_condition_repeater": [
+                                            {
+                                                "_id": "f1ac3c2"
+                                            }
+                                        ]
+                                    },
+                                    "elements": [
+                                        {
+                                            "id": "3356a852",
+                                            "settings": {
+                                                "tabs": [
+                                                    {
+                                                        "tab_title": "Donec vel fringilla neque ullam sit amet libero ullamcorper?",
+                                                        "tab_content": "Phasellus quis diam sed ligula sagittis tempus malesuada sed eros. Quisque elementum, diam et pellentesque volutpat, ligula diam suscipit ligula, sit amet hendrerit arcu ipsum eu nulla. Morbi sed molestie nulla, ac viverra turpis.",
+                                                        "_id": "615452f"
+                                                    },
+                                                    {
+                                                        "tab_title": "Fusce faucibus vitae velit lacinia bibendum?",
+                                                        "tab_content": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Curabitur interdum, arcu a accumsan vulputate, leo diam sodales mi, et bibendum mi nunc at lorem. Etiam ut nisi hendrerit, iaculis metus at, accumsan purus. Vestibulum facilisis iaculis mauris ac pulvinar.<\/p>",
+                                                        "_id": "32563d9"
+                                                    },
+                                                    {
+                                                        "_id": "c07ca1a",
+                                                        "tab_title": "Sed eget justo eget urna placerat dapibus non magna?",
+                                                        "tab_content": "Phasellus quis diam sed ligula sagittis tempus malesuada sed eros. Quisque elementum, diam et pellentesque volutpat, ligula diam suscipit ligula, sit amet hendrerit arcu ipsum eu nulla. Morbi sed molestie nulla, ac viverra turpis."
+                                                    },
+                                                    {
+                                                        "_id": "915396c",
+                                                        "tab_title": "Proin neque metus, pellentesque vitae cursus quis?",
+                                                        "tab_content": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Curabitur interdum, arcu a accumsan vulputate, leo diam sodales mi, et bibendum mi nunc at lorem. Etiam ut nisi hendrerit, iaculis metus at, accumsan purus. Vestibulum facilisis iaculis mauris ac pulvinar.<\/p>"
+                                                    }
+                                                ],
+                                                "border_width": {
+                                                    "unit": "px",
+                                                    "size": 2,
+                                                    "sizes": []
+                                                },
+                                                "title_padding": {
+                                                    "unit": "px",
+                                                    "top": "20",
+                                                    "right": "20",
+                                                    "bottom": "20",
+                                                    "left": "20",
+                                                    "isLinked": false
+                                                },
+                                                "icon_align": "right",
+                                                "content_padding": {
+                                                    "unit": "px",
+                                                    "top": "30",
+                                                    "right": "20",
+                                                    "bottom": "30",
+                                                    "left": "20",
+                                                    "isLinked": false
+                                                },
+                                                "__globals__": {
+                                                    "border_color": "globals\/colors?id=text",
+                                                    "title_color": "globals\/colors?id=accent",
+                                                    "tab_active_color": "globals\/colors?id=accent",
+                                                    "icon_color": "globals\/colors?id=text",
+                                                    "icon_active_color": "globals\/colors?id=text",
+                                                    "content_color": "globals\/colors?id=text",
+                                                    "title_typography_typography": "globals\/typography?id=secondary",
+                                                    "content_typography_typography": "globals\/typography?id=text",
+                                                    "title_background": "globals\/colors?id=text"
+                                                },
+                                                "pa_condition_repeater": [
+                                                    {
+                                                        "_id": "83bd813"
+                                                    }
+                                                ],
+                                                "_animation": "fadeInUp"
+                                            },
+                                            "elements": [],
+                                            "isInner": false,
+                                            "widgetType": "accordion",
+                                            "elType": "widget"
+                                        }
+                                    ],
+                                    "isInner": true,
+                                    "elType": "column"
+                                },
+                                {
+                                    "id": "ee833e1",
+                                    "settings": {
+                                        "_column_size": 50,
+                                        "_inline_size": null,
+                                        "margin": {
+                                            "unit": "px",
+                                            "top": "0",
+                                            "right": "0",
+                                            "bottom": "0",
+                                            "left": "0",
+                                            "isLinked": false
+                                        },
+                                        "padding": {
+                                            "unit": "px",
+                                            "top": "0",
+                                            "right": "0",
+                                            "bottom": "0",
+                                            "left": "30",
+                                            "isLinked": false
+                                        },
+                                        "padding_mobile": {
+                                            "unit": "px",
+                                            "top": "0",
+                                            "right": "0",
+                                            "bottom": "0",
+                                            "left": "0",
+                                            "isLinked": false
+                                        },
+                                        "pa_condition_repeater": [
+                                            {
+                                                "_id": "a4bf663"
+                                            }
+                                        ]
+                                    },
+                                    "elements": [
+                                        {
+                                            "id": "36c8a28f",
+                                            "settings": {
+                                                "tabs": [
+                                                    {
+                                                        "tab_title": "Sed ultricies sapien sapien, non sodales ipsum dapibus?",
+                                                        "tab_content": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Curabitur interdum, arcu a accumsan vulputate, leo diam sodales mi, et bibendum mi nunc at lorem. Etiam ut nisi hendrerit, iaculis metus at, accumsan purus.",
+                                                        "_id": "615452f"
+                                                    },
+                                                    {
+                                                        "tab_title": "Lorem ipsum dolor sit amet, consectetur adipiscing elit?",
+                                                        "tab_content": "Phasellus quis diam sed ligula sagittis tempus malesuada sed eros. Quisque elementum, diam et pellentesque volutpat, ligula diam suscipit ligula, sit amet hendrerit arcu ipsum eu nulla. Morbi sed molestie nulla, ac viverra turpis.",
+                                                        "_id": "32563d9"
+                                                    },
+                                                    {
+                                                        "_id": "c07ca1a",
+                                                        "tab_title": "Nam maximus nisi ac aliquam blandit?",
+                                                        "tab_content": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Curabitur interdum, arcu a accumsan vulputate, leo diam sodales mi, et bibendum mi nunc at lorem. Etiam ut nisi hendrerit, iaculis metus at, accumsan purus. Vestibulum facilisis iaculis mauris ac pulvinar."
+                                                    },
+                                                    {
+                                                        "_id": "915396c",
+                                                        "tab_title": "Cras ut nibh pretium, porta eros eget, tristique diam?",
+                                                        "tab_content": "Phasellus quis diam sed ligula sagittis tempus malesuada sed eros. Quisque elementum, diam et pellentesque volutpat, ligula diam suscipit ligula, sit amet hendrerit arcu ipsum eu nulla. Morbi sed molestie nulla, ac viverra turpis."
+                                                    }
+                                                ],
+                                                "border_width": {
+                                                    "unit": "px",
+                                                    "size": 2,
+                                                    "sizes": []
+                                                },
+                                                "title_padding": {
+                                                    "unit": "px",
+                                                    "top": "20",
+                                                    "right": "20",
+                                                    "bottom": "20",
+                                                    "left": "20",
+                                                    "isLinked": false
+                                                },
+                                                "icon_align": "right",
+                                                "content_padding": {
+                                                    "unit": "px",
+                                                    "top": "30",
+                                                    "right": "20",
+                                                    "bottom": "30",
+                                                    "left": "20",
+                                                    "isLinked": false
+                                                },
+                                                "__globals__": {
+                                                    "border_color": "globals\/colors?id=text",
+                                                    "title_color": "globals\/colors?id=accent",
+                                                    "tab_active_color": "globals\/colors?id=accent",
+                                                    "icon_color": "globals\/colors?id=text",
+                                                    "icon_active_color": "globals\/colors?id=text",
+                                                    "content_color": "globals\/colors?id=text",
+                                                    "title_typography_typography": "globals\/typography?id=secondary",
+                                                    "content_typography_typography": "globals\/typography?id=text",
+                                                    "title_background": "globals\/colors?id=text"
+                                                },
+                                                "pa_condition_repeater": [
+                                                    {
+                                                        "_id": "83bd813"
+                                                    }
+                                                ],
+                                                "_animation": "fadeInUp",
+                                                "_animation_delay": 200
+                                            },
+                                            "elements": [],
+                                            "isInner": false,
+                                            "widgetType": "accordion",
+                                            "elType": "widget"
+                                        }
+                                    ],
+                                    "isInner": true,
+                                    "elType": "column"
+                                }
+                            ],
+                            "isInner": true,
+                            "elType": "section"
+                        }
+                    ],
+                    "isInner": false,
+                    "elType": "column"
+                }
+            ],
+            "isInner": false,
+            "elType": "section"
+        }
+    ],
+    "page_settings": {
+        "eael_ext_toc_title": "Table of Contents"
+    }
+}
